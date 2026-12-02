@@ -1,0 +1,15 @@
+name,value
+general_delivery_ms,2.4
+join_discovery_ms,548
+quit_notice_ms,1.0
+kill_timeout_s,15.9
+dup_reject_ms,138
+twin_rounds,4
+private_delivery_ms,10.4
+nonce_trials,30
+invalid_dropped,36
+chat_bytes_one,39
+dm_bytes_one,102
+chat_bytes_max,538
+dm_bytes_max,766
+udp_max_payload,65507

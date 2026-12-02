@@ -1,0 +1,10 @@
+processor=AMD Ryzen 7 6800HS with Radeon Graphics
+logical_processors=16
+cores_per_socket=8
+threads_per_core=2
+memory_gib=14.8
+os=CachyOS
+kernel=7.3.6-3-cachyos
+dotnet=10.0.114
+python=3.14.10
+date=2026-11-30

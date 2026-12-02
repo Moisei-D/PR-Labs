@@ -1,0 +1,23 @@
+  0.54  Ana      < Joined chat as Ana (endpoint 127.0.0.1:60201, broadcast 127.255.255.255:5303, log /home/moiseid/RiderProjects/PR-Labs/Lab3/data/task3_Ana.log).
+  0.54  Ana      < Commands: <text> | /msg <name> <text> | /users | /quit
+  1.08  Ana      < * Ion joined the chat
+  1.08  Ion      < Joined chat as Ion (endpoint 127.0.0.1:57396, broadcast 127.255.255.255:5303, log /home/moiseid/RiderProjects/PR-Labs/Lab3/data/task3_Ion.log).
+  1.08  Ion      < Commands: <text> | /msg <name> <text> | /users | /quit
+  1.62  Ion      < * Maria joined the chat
+  1.62  Ana      < * Maria joined the chat
+  1.62  Maria    < Joined chat as Maria (endpoint 127.0.0.1:50430, broadcast 127.255.255.255:5303, log /home/moiseid/RiderProjects/PR-Labs/Lab3/data/task3_Maria.log).
+  1.62  Maria    < Commands: <text> | /msg <name> <text> | /users | /quit
+  1.77  Ana      > /msg Ion see you at five
+  1.78  Ana      < [private -> Ion] see you at five
+  1.78  Ion      < [private] Ana: see you at five
+  1.94  Ana      > /msg Ghost hello there
+  1.94  Ana      < Error: 'Ghost' is not online.
+  1.95  # Ion killed with SIGKILL (kill -9)
+  2.96  Ana      > /msg Ion are you still there?
+  2.96  Ana      < [private -> Ion] are you still there?
+  3.17  Ana      > still alive after sending to dead peer
+  3.17  Ana      < [general] Ana: still alive after sending to dead peer
+  3.17  Maria    < [general] Ana: still alive after sending to dead peer
+  3.18  Ana      > /quit
+  3.18  Maria    < * Ana left the chat
+  3.18  Maria    > /quit

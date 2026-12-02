@@ -1,0 +1,14 @@
+\begin{tabular}{llp{0.48\textwidth}r}
+\toprule
+Scenario & For & What it checks & Passed \\
+\midrule
+\texttt{task1} & Task 1 & general broadcast, single copy at author, mid-line arrival, 500-char limit & 8 of 8 \\
+\texttt{task2} & Task 2 & discovery < 1 s, /users, 5 s ALIVE heartbeats, /quit, 15 s crash timeout & 6 of 6 \\
+\texttt{unique\_name} & Task 2 & duplicate name refused; simultaneous same-name race (4 rounds) & 3 of 3 \\
+\texttt{task3} & Task 3 & unicast /msg to personal port, 0 B on third local peer, offline error & 5 of 5 \\
+\texttt{task4} & Task 4 & PBKDF2 + AES-256-GCM wire check, 30 nonces, wrong key, 4 tampering attacks & 6 of 6 \\
+\texttt{invalid} & Req. 6 & 36 malformed, random, > 500-char and 10,000 B datagrams dropped & 3 of 3 \\
+\texttt{interop\_py} & Bonus & C\# and Python peers chatting on general and encrypted /msg & 3 of 3 \\
+\texttt{measurements} & Questions & wire sizes (1..500 chars) and 65,507 B UDP kernel limit & 2 of 2 \\
+\bottomrule
+\end{tabular}

@@ -10,13 +10,19 @@ Lab1/data/parts/
 
 # Lab 2: the saved stock and the output of tests/scenarios.py (the report keeps its own copy)
 Lab2/data/
+# Lab 3: peer logs and output of tests/scenarios.py (the report keeps its own copy)
+Lab3/data/
+Lab3/*.log
 __pycache__/
+*.pyc
 
 # LaTeX build output
 Reports/**/*.aux
 Reports/**/*.log
+!Reports/**/data/*.log
 Reports/**/*.out
 Reports/**/*.toc
+Reports/**/*.xdv
 Reports/**/*.synctex.gz
 Reports/**/*.fls
 Reports/**/*.fdb_latexmk

@@ -35,3 +35,19 @@ cd "Lab2 Report" && tectonic Lab2_Moisei_Daniel_Report.tex
 
 The environment table, the transcripts and every number of the report come from the last run of the scenarios,
 so the report describes the machine on which they were run: run them again on your own machine before compiling.
+
+## `Lab3 Report/` – A Local Network Chat
+
+| Path | Content |
+|------|---------|
+| `Lab3_Moisei_Daniel_Report.tex` / `.pdf` | the report (`tectonic Lab3_Moisei_Daniel_Report.tex`) |
+| `data/` | the output of `Lab3/tests/scenarios.py`, copied from `Lab3/data`: transcripts (`*_transcript.txt`), peer datagram logs (`*.log`), `checks.csv`, `facts.csv`, `sizes.csv`, `environment.txt` |
+| `plots/make_figures.py` | makes `figures/` and `tables/` (including `tables/numbers.tex` and `tables/excerpt_*.txt`) from `data/` |
+| `figures/` | charts (pdf for LaTeX, png for preview) and the university logo |
+| `tables/` | generated LaTeX tables, numbers and excerpts |
+
+```bash
+cp ../Lab3/data/*.txt ../Lab3/data/*.log ../Lab3/data/*.csv "Lab3 Report/data/"
+.venv/bin/python "Lab3 Report/plots/make_figures.py"
+cd "Lab3 Report" && tectonic Lab3_Moisei_Daniel_Report.tex
+```

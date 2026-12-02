@@ -1,0 +1,17 @@
+  0.54  Ana      < Joined chat as Ana (endpoint 127.0.0.1:40609, broadcast 127.255.255.255:5302, log
+                  data/unique_name_Ana.log).
+  1.07  Ana      < * Ion joined the chat
+  1.08  Ion      < Joined chat as Ion (endpoint 127.0.0.1:56755, broadcast 127.255.255.255:5302, log
+                  data/unique_name_Ion.log).
+  1.21  AnaDup   < Error: the name 'Ana' is already in use.
+  1.42  Ion      > /users
+  1.42  Ion      < Online (2): Ion (127.0.0.1:56755, you), Ana (127.0.0.1:40609)
+  1.57  Twin1_1  < Error: the name 'Twin1' is already in use.
+  1.97  Ana      < * Twin1 joined the chat
+  1.97  Ion      < * Twin1 joined the chat
+  1.97  Twin1_0  < Joined chat as Twin1 (endpoint 127.0.0.1:50295, broadcast 127.255.255.255:5302, log
+                  data/unique_name_Twin1_0.log).
+  1.97  Twin1_0  > /quit
+  1.97  Ion      < * Twin1 left the chat
+  1.97  Ana      < * Twin1 left the chat
+  2.12  Twin2_0  < Error: the name 'Twin2' is already in use.

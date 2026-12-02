@@ -1,0 +1,32 @@
+  0.54  Ana      < Joined chat as Ana (endpoint 127.0.0.1:52115, broadcast 127.255.255.255:5306, log
+                  data/interop_py_Ana.log).
+  1.08  Ana      < * Ion joined the chat
+  1.08  Ion      < Joined chat as Ion (endpoint 127.0.0.1:38637, broadcast 127.255.255.255:5306, log
+                  data/interop_py_Ion.log).
+  1.58  Ana      < * MariaPy joined the chat
+  1.58  Ion      < * MariaPy joined the chat
+  1.58  MariaPy  < Joined chat as MariaPy (endpoint 127.0.0.1:47955, broadcast 127.255.255.255:5306, log
+                  data/interop_py_MariaPy.log).
+  1.78  Ana      > hello Python peer from C#!
+  1.79  Ana      < [general] Ana: hello Python peer from C#!
+  1.79  MariaPy  < [general] Ana: hello Python peer from C#!
+  1.79  Ion      < [general] Ana: hello Python peer from C#!
+  1.79  MariaPy  > salut C# peers from Python!
+  1.79  Ion      < [general] MariaPy: salut C# peers from Python!
+  1.79  MariaPy  < [general] MariaPy: salut C# peers from Python!
+  1.79  Ana      < [general] MariaPy: salut C# peers from Python!
+  1.80  Ana      > /msg MariaPy encrypted hello from C# to Python
+  1.81  Ana      < [private -> MariaPy] encrypted hello from C# to Python
+  1.81  MariaPy  < [private] Ana: encrypted hello from C# to Python
+  1.81  MariaPy  > /msg Ion encrypted reply from Python to C#
+  1.81  MariaPy  < [private -> Ion] encrypted reply from Python to C#
+  1.82  Ion      < [private] MariaPy: encrypted reply from Python to C#
+  1.82  MariaPy  > /users
+  1.82  MariaPy  < Online (3): MariaPy (127.0.0.1:47955, you), Ana (127.0.0.1:52115), Ion
+                  (127.0.0.1:38637)
+  1.83  MariaPy  > /quit
+  1.84  Ion      < * MariaPy left the chat
+  1.84  Ana      < * MariaPy left the chat
+  1.84  Ana      > /quit
+  1.85  Ion      < * Ana left the chat
+  1.85  Ion      > /quit

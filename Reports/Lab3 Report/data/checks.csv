@@ -1,0 +1,37 @@
+scenario,check,result,detail
+task1,general message reaches all three peers,PASS,
+task1,general message sent as a single broadcast datagram,PASS,1 SEND CHAT
+task1,author sees own general message exactly once,PASS,
+task1,Ana recognised her own looped-back broadcast,PASS,
+task1,message from Ion shown immediately while Ana is mid-line,PASS,
+task1,Ana's half-typed line still goes out intact when Enter is pressed,PASS,
+task1,500-character message is sent and delivered in one datagram,PASS,
+task1,501-character message is rejected locally and not sent,PASS,
+task2,new peer joins and knows everybody with endpoints within 1 second,PASS,548 ms
+task2,existing peers immediately show '* Maria joined the chat',PASS,
+task2,peers send ALIVE every 5 s and stay online without chatting,PASS,2 ALIVE sent in 11 s
+task2,peer leaving with /quit says goodbye and is noticed at once,PASS,1.0 ms
+task2,"3 s after kill -9, others still list the killed peer (UDP has no connection close)",PASS,
+task2,killed peer is considered gone ~15 s after its last datagram,PASS,15.88 s
+unique_name,peer starting with a name in use is told so and exits without joining,PASS,"138 ms, exit=1"
+unique_name,rejected duplicate does not disturb existing peers or overwrite endpoint,PASS,
+unique_name,simultaneous same-name start: exactly one joins and one yields (4 rounds),PASS,4/4
+task3,private message reaches its receiver in one unicast datagram,PASS,10.4 ms
+task3,"private message is sent to Ion's personal port, not the shared chat port",PASS,
+task3,another peer on the same computer (Maria) receives 0 bytes of the private message,PASS,
+task3,private message to offline name prints an error and sends no datagram,PASS,
+task3,private message to a peer killed 1 s ago goes out without crashing sender,PASS,
+task4,peer with a wrong passphrase cannot read private message and logs bad-auth-tag,PASS,
+task4,wire datagram of private message contains no plaintext,PASS,171 B on wire
+task4,30 private messages use 30 distinct random 96-bit nonces,PASS,30/30 unique
+task4,general channel datagram stays unencrypted UTF-8 JSON,PASS,
+task4,"tampering with ciphertext, tag, nonce or sender name is rejected (4/4 dropped)",PASS,4 bad-auth-tag drops
+task4,authentic private message between peers with the passphrase succeeds,PASS,
+invalid,all 36 invalid/random/oversized datagrams were dropped and logged,PASS,logged 36 DROP lines
+invalid,"10,000-byte datagram logged with exact byte size (10000 B)",PASS,
+invalid,peer never crashes and continues general + private chat normally,PASS,
+interop_py,general channel works in both directions between C# and Python,PASS,
+interop_py,AES-256-GCM private messages interoperate C# <-> Python,PASS,
+interop_py,Python peer tracks /users and notifies C# peers on /quit,PASS,
+measurements,500-char CHAT and encrypted DM both stay well below 1400-byte MTU limit,PASS,"CHAT=538 B, DM=766 B"
+measurements,"UDP allows 65,507 B max IPv4 payload and rejects 65,508 B and 100,000 B with EMSGSIZE",PASS,"65507->OK, 65508->EMSGSIZE, 100000->EMSGSIZE"

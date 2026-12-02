@@ -1,0 +1,43 @@
+  0.54  Ana      < Joined chat as Ana (endpoint 127.0.0.1:40609, broadcast 127.255.255.255:5302, log /home/moiseid/RiderProjects/PR-Labs/Lab3/data/unique_name_Ana.log).
+  0.54  Ana      < Commands: <text> | /msg <name> <text> | /users | /quit
+  1.07  Ana      < * Ion joined the chat
+  1.08  Ion      < Joined chat as Ion (endpoint 127.0.0.1:56755, broadcast 127.255.255.255:5302, log /home/moiseid/RiderProjects/PR-Labs/Lab3/data/unique_name_Ion.log).
+  1.08  Ion      < Commands: <text> | /msg <name> <text> | /users | /quit
+  1.21  AnaDup   < Error: the name 'Ana' is already in use.
+  1.42  Ion      > /users
+  1.42  Ion      < Online (2): Ion (127.0.0.1:56755, you), Ana (127.0.0.1:40609)
+  1.57  Twin1_1  < Error: the name 'Twin1' is already in use.
+  1.97  Ana      < * Twin1 joined the chat
+  1.97  Ion      < * Twin1 joined the chat
+  1.97  Twin1_0  < Joined chat as Twin1 (endpoint 127.0.0.1:50295, broadcast 127.255.255.255:5302, log /home/moiseid/RiderProjects/PR-Labs/Lab3/data/unique_name_Twin1_0.log).
+  1.97  Twin1_0  > /quit
+  1.97  Twin1_0  < Commands: <text> | /msg <name> <text> | /users | /quit
+  1.97  Ion      < * Twin1 left the chat
+  1.97  Ana      < * Twin1 left the chat
+  2.12  Twin2_0  < Error: the name 'Twin2' is already in use.
+  2.51  Ion      < * Twin2 joined the chat
+  2.51  Ana      < * Twin2 joined the chat
+  2.51  Twin2_1  < Joined chat as Twin2 (endpoint 127.0.0.1:35976, broadcast 127.255.255.255:5302, log /home/moiseid/RiderProjects/PR-Labs/Lab3/data/unique_name_Twin2_1.log).
+  2.51  Twin2_1  > /quit
+  2.51  Twin2_1  < Commands: <text> | /msg <name> <text> | /users | /quit
+  2.52  Ion      < * Twin2 left the chat
+  2.52  Ana      < * Twin2 left the chat
+  2.67  Twin3_1  < Error: the name 'Twin3' is already in use.
+  3.07  Ana      < * Twin3 joined the chat
+  3.07  Ion      < * Twin3 joined the chat
+  3.07  Twin3_0  < Joined chat as Twin3 (endpoint 127.0.0.1:33149, broadcast 127.255.255.255:5302, log /home/moiseid/RiderProjects/PR-Labs/Lab3/data/unique_name_Twin3_0.log).
+  3.07  Twin3_0  > /quit
+  3.07  Twin3_0  < Commands: <text> | /msg <name> <text> | /users | /quit
+  3.07  Ana      < * Twin3 left the chat
+  3.07  Ion      < * Twin3 left the chat
+  3.22  Twin4_1  < Error: the name 'Twin4' is already in use.
+  3.62  Ana      < * Twin4 joined the chat
+  3.62  Ion      < * Twin4 joined the chat
+  3.62  Twin4_0  < Joined chat as Twin4 (endpoint 127.0.0.1:45534, broadcast 127.255.255.255:5302, log /home/moiseid/RiderProjects/PR-Labs/Lab3/data/unique_name_Twin4_0.log).
+  3.62  Twin4_0  > /quit
+  3.62  Twin4_0  < Commands: <text> | /msg <name> <text> | /users | /quit
+  3.62  Ion      < * Twin4 left the chat
+  3.62  Ana      < * Twin4 left the chat
+  3.63  Ana      > /quit
+  3.63  Ion      < * Ana left the chat
+  3.63  Ion      > /quit

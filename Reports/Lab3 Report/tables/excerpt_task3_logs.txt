@@ -1,0 +1,9 @@
+--- Ana (sender) ---
+18:04:48.446  SEND  127.0.0.1:57396        DM                  118 B
+18:04:49.625  SEND  127.0.0.1:57396        DM                  146 B
+18:04:49.834  SEND  127.255.255.255:5303   CHAT                 76 B
+18:04:49.835  RECV  127.0.0.1:60201        CHAT-self            76 B
+--- Ion (receiver) ---
+18:04:48.449  RECV  127.0.0.1:60201        DM                  118 B
+--- Maria (third peer on the same computer and chat port) ---
+18:04:49.835  RECV  127.0.0.1:60201        CHAT                 76 B
