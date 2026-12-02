@@ -1,0 +1,87 @@
+  0.54  Ana      < Joined chat as Ana (endpoint 127.0.0.1:56991, broadcast 127.255.255.255:5304, log /home/moiseid/RiderProjects/PR-Labs/Lab3/data/task4_Ana.log).
+  0.54  Ana      < Commands: <text> | /msg <name> <text> | /users | /quit
+  1.08  Ana      < * Ion joined the chat
+  1.08  Ion      < Joined chat as Ion (endpoint 127.0.0.1:59056, broadcast 127.255.255.255:5304, log /home/moiseid/RiderProjects/PR-Labs/Lab3/data/task4_Ion.log).
+  1.08  Ion      < Commands: <text> | /msg <name> <text> | /users | /quit
+  1.61  Ion      < * Eve joined the chat
+  1.61  Ana      < * Eve joined the chat
+  1.61  Eve      < Joined chat as Eve (endpoint 127.0.0.1:49566, broadcast 127.255.255.255:5304, log /home/moiseid/RiderProjects/PR-Labs/Lab3/data/task4_Eve.log).
+  1.61  Eve      < Commands: <text> | /msg <name> <text> | /users | /quit
+  1.76  Ana      > /msg Eve vault-pin-9482-top-secret
+  1.77  Ana      < [private -> Eve] vault-pin-9482-top-secret
+  2.02  Eve      < * Inspector joined the chat
+  2.02  Ana      < * Inspector joined the chat
+  2.02  Ion      < * Inspector joined the chat
+  2.17  Ana      > /msg Inspector secret message number 0 (vault-pin-9482-top-secret)
+  2.17  Ana      > /msg Inspector secret message number 1 (vault-pin-9482-top-secret)
+  2.17  Ana      < [private -> Inspector] secret message number 0 (vault-pin-9482-top-secret)
+  2.17  Ana      > /msg Inspector secret message number 2 (vault-pin-9482-top-secret)
+  2.17  Ana      > /msg Inspector secret message number 3 (vault-pin-9482-top-secret)
+  2.17  Ana      < [private -> Inspector] secret message number 1 (vault-pin-9482-top-secret)
+  2.17  Ana      > /msg Inspector secret message number 4 (vault-pin-9482-top-secret)
+  2.17  Ana      < [private -> Inspector] secret message number 2 (vault-pin-9482-top-secret)
+  2.17  Ana      > /msg Inspector secret message number 5 (vault-pin-9482-top-secret)
+  2.17  Ana      < [private -> Inspector] secret message number 3 (vault-pin-9482-top-secret)
+  2.17  Ana      > /msg Inspector secret message number 6 (vault-pin-9482-top-secret)
+  2.17  Ana      < [private -> Inspector] secret message number 4 (vault-pin-9482-top-secret)
+  2.17  Ana      > /msg Inspector secret message number 7 (vault-pin-9482-top-secret)
+  2.17  Ana      < [private -> Inspector] secret message number 5 (vault-pin-9482-top-secret)
+  2.17  Ana      > /msg Inspector secret message number 8 (vault-pin-9482-top-secret)
+  2.17  Ana      > /msg Inspector secret message number 9 (vault-pin-9482-top-secret)
+  2.17  Ana      < [private -> Inspector] secret message number 6 (vault-pin-9482-top-secret)
+  2.17  Ana      > /msg Inspector secret message number 10 (vault-pin-9482-top-secret)
+  2.17  Ana      < [private -> Inspector] secret message number 7 (vault-pin-9482-top-secret)
+  2.17  Ana      > /msg Inspector secret message number 11 (vault-pin-9482-top-secret)
+  2.17  Ana      < [private -> Inspector] secret message number 8 (vault-pin-9482-top-secret)
+  2.17  Ana      > /msg Inspector secret message number 12 (vault-pin-9482-top-secret)
+  2.17  Ana      < [private -> Inspector] secret message number 9 (vault-pin-9482-top-secret)
+  2.17  Ana      > /msg Inspector secret message number 13 (vault-pin-9482-top-secret)
+  2.17  Ana      < [private -> Inspector] secret message number 10 (vault-pin-9482-top-secret)
+  2.17  Ana      > /msg Inspector secret message number 14 (vault-pin-9482-top-secret)
+  2.17  Ana      < [private -> Inspector] secret message number 11 (vault-pin-9482-top-secret)
+  2.17  Ana      > /msg Inspector secret message number 15 (vault-pin-9482-top-secret)
+  2.17  Ana      < [private -> Inspector] secret message number 12 (vault-pin-9482-top-secret)
+  2.17  Ana      > /msg Inspector secret message number 16 (vault-pin-9482-top-secret)
+  2.17  Ana      < [private -> Inspector] secret message number 13 (vault-pin-9482-top-secret)
+  2.17  Ana      > /msg Inspector secret message number 17 (vault-pin-9482-top-secret)
+  2.17  Ana      < [private -> Inspector] secret message number 14 (vault-pin-9482-top-secret)
+  2.17  Ana      > /msg Inspector secret message number 18 (vault-pin-9482-top-secret)
+  2.17  Ana      < [private -> Inspector] secret message number 15 (vault-pin-9482-top-secret)
+  2.17  Ana      > /msg Inspector secret message number 19 (vault-pin-9482-top-secret)
+  2.17  Ana      < [private -> Inspector] secret message number 16 (vault-pin-9482-top-secret)
+  2.17  Ana      > /msg Inspector secret message number 20 (vault-pin-9482-top-secret)
+  2.17  Ana      < [private -> Inspector] secret message number 17 (vault-pin-9482-top-secret)
+  2.17  Ana      < [private -> Inspector] secret message number 18 (vault-pin-9482-top-secret)
+  2.17  Ana      > /msg Inspector secret message number 21 (vault-pin-9482-top-secret)
+  2.17  Ana      < [private -> Inspector] secret message number 19 (vault-pin-9482-top-secret)
+  2.17  Ana      > /msg Inspector secret message number 22 (vault-pin-9482-top-secret)
+  2.17  Ana      < [private -> Inspector] secret message number 20 (vault-pin-9482-top-secret)
+  2.17  Ana      > /msg Inspector secret message number 23 (vault-pin-9482-top-secret)
+  2.17  Ana      < [private -> Inspector] secret message number 21 (vault-pin-9482-top-secret)
+  2.17  Ana      > /msg Inspector secret message number 24 (vault-pin-9482-top-secret)
+  2.17  Ana      < [private -> Inspector] secret message number 22 (vault-pin-9482-top-secret)
+  2.17  Ana      > /msg Inspector secret message number 25 (vault-pin-9482-top-secret)
+  2.17  Ana      < [private -> Inspector] secret message number 23 (vault-pin-9482-top-secret)
+  2.17  Ana      > /msg Inspector secret message number 26 (vault-pin-9482-top-secret)
+  2.17  Ana      < [private -> Inspector] secret message number 24 (vault-pin-9482-top-secret)
+  2.17  Ana      > /msg Inspector secret message number 27 (vault-pin-9482-top-secret)
+  2.17  Ana      < [private -> Inspector] secret message number 25 (vault-pin-9482-top-secret)
+  2.17  Ana      > /msg Inspector secret message number 28 (vault-pin-9482-top-secret)
+  2.17  Ana      < [private -> Inspector] secret message number 26 (vault-pin-9482-top-secret)
+  2.17  Ana      > /msg Inspector secret message number 29 (vault-pin-9482-top-secret)
+  2.17  Ana      < [private -> Inspector] secret message number 27 (vault-pin-9482-top-secret)
+  2.17  Ana      < [private -> Inspector] secret message number 28 (vault-pin-9482-top-secret)
+  2.17  Ana      < [private -> Inspector] secret message number 29 (vault-pin-9482-top-secret)
+  2.17  Ana      > public announcement on general
+  2.17  Ana      < [general] Ana: public announcement on general
+  2.17  Eve      < [general] Ana: public announcement on general
+  2.17  Ion      < [general] Ana: public announcement on general
+  2.49  Ana      > /msg Ion authentic encrypted message
+  2.50  Ana      < [private -> Ion] authentic encrypted message
+  2.50  Ion      < [private] Ana: authentic encrypted message
+  2.51  Ana      > /quit
+  2.51  Ion      < * Ana left the chat
+  2.51  Eve      < * Ana left the chat
+  2.51  Ion      > /quit
+  2.51  Eve      < * Ion left the chat
+  2.52  Eve      > /quit

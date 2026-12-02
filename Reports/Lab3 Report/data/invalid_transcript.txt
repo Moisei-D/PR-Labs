@@ -1,0 +1,25 @@
+  0.53  Ana      < Joined chat as Ana (endpoint 127.0.0.1:59027, broadcast 127.255.255.255:5305, log /home/moiseid/RiderProjects/PR-Labs/Lab3/data/invalid_Ana.log).
+  0.53  Ana      < Commands: <text> | /msg <name> <text> | /users | /quit
+  1.07  Ana      < * Ion joined the chat
+  1.07  Ion      < Joined chat as Ion (endpoint 127.0.0.1:42701, broadcast 127.255.255.255:5305, log /home/moiseid/RiderProjects/PR-Labs/Lab3/data/invalid_Ion.log).
+  1.07  Ion      < Commands: <text> | /msg <name> <text> | /users | /quit
+  1.25  # injecting malformed datagram 'netcat-text' (27 B) -> 127.255.255.255:5305
+  1.28  # injecting malformed datagram 'random-binary' (256 B) -> 127.0.0.1:59027
+  1.31  # injecting malformed datagram 'json-array' (9 B) -> 127.0.0.1:59027
+  1.34  # injecting malformed datagram 'json-empty-obj' (2 B) -> 127.0.0.1:59027
+  1.37  # injecting malformed datagram 'unknown-type' (27 B) -> 127.255.255.255:5305
+  1.40  # injecting malformed datagram 'empty-chat' (38 B) -> 127.255.255.255:5305
+  1.43  # injecting malformed datagram 'chat-501-chars' (544 B) -> 127.255.255.255:5305
+  1.46  # injecting malformed datagram 'dm-missing-tag' (57 B) -> 127.0.0.1:59027
+  1.49  # injecting malformed datagram 'dm-bad-base64' (67 B) -> 127.0.0.1:59027
+  1.52  # injecting malformed datagram 'dm-520-chars' (794 B) -> 127.0.0.1:59027
+  1.55  # injecting malformed datagram 'oversized-10kb' (10000 B) -> 127.0.0.1:59027
+  1.88  Ion      > Ana, are you still alive after the garbage storm?
+  1.88  Ion      < [general] Ion: Ana, are you still alive after the garbage storm?
+  1.88  Ana      < [general] Ion: Ana, are you still alive after the garbage storm?
+  1.89  Ana      > /msg Ion yes, completely fine!
+  1.89  Ana      < [private -> Ion] yes, completely fine!
+  1.90  Ion      < [private] Ana: yes, completely fine!
+  1.90  Ana      > /quit
+  1.90  Ion      < * Ana left the chat
+  1.91  Ion      > /quit

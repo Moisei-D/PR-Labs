@@ -1,0 +1,9 @@
+--- Eve (wrong passphrase: drops Ana's private message) ---
+18:04:51.636  DROP  127.0.0.1:56991        bad-auth-tag        144 B
+--- Ion (4 tampered datagrams dropped, then authentic DM accepted) ---
+18:04:52.059  DROP  127.0.0.1:60987        bad-auth-tag        122 B
+18:04:52.059  DROP  127.0.0.1:60987        bad-auth-tag        122 B
+18:04:52.059  DROP  127.0.0.1:60987        bad-auth-tag        122 B
+18:04:52.059  DROP  127.0.0.1:60987        bad-auth-tag        122 B
+18:04:52.356  RECV  127.0.0.1:56991        DM                  134 B
+18:04:52.365  RECV  127.0.0.1:56991        LEAVE                29 B

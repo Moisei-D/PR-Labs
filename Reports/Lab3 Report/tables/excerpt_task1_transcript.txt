@@ -1,0 +1,21 @@
+  0.54  Ana      < Joined chat as Ana (endpoint 127.0.0.1:36410, broadcast 127.255.255.255:5300, log
+                  data/task1_Ana.log).
+  1.08  Ana      < * Ion joined the chat
+  1.08  Ion      < Joined chat as Ion (endpoint 127.0.0.1:58834, broadcast 127.255.255.255:5300, log
+                  data/task1_Ion.log).
+  1.62  Ion      < * Maria joined the chat
+  1.62  Ana      < * Maria joined the chat
+  1.62  Maria    < Joined chat as Maria (endpoint 127.0.0.1:60431, broadcast 127.255.255.255:5300, log
+                  data/task1_Maria.log).
+  1.77  Ana      > hello everyone
+  1.77  Ana      < [general] Ana: hello everyone
+  1.77  Ion      < [general] Ana: hello everyone
+  1.77  Maria    < [general] Ana: hello everyone
+  1.78  Ana      > typing my reply
+  1.86  Ion      > incoming while Ana types
+  1.87  Ion      < [general] Ion: incoming while Ana types
+  1.87  Maria    < [general] Ion: incoming while Ana types
+  1.87  Ana      < [general] Ion: incoming while Ana types
+  1.88  Ana      >  right now\n
+  1.88  Ana      < [general] Ana: typing my reply right now
+  1.88  Ion      < [general] Ana: typing my reply right now

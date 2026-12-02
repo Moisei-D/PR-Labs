@@ -1,0 +1,25 @@
+  0.53  Ana      < Joined chat as Ana (endpoint 127.0.0.1:57331, broadcast 127.255.255.255:5301, log /home/moiseid/RiderProjects/PR-Labs/Lab3/data/task2_Ana.log).
+  0.53  Ana      < Commands: <text> | /msg <name> <text> | /users | /quit
+  1.07  Ana      < * Ion joined the chat
+  1.07  Ion      < Joined chat as Ion (endpoint 127.0.0.1:56097, broadcast 127.255.255.255:5301, log /home/moiseid/RiderProjects/PR-Labs/Lab3/data/task2_Ion.log).
+  1.07  Ion      < Commands: <text> | /msg <name> <text> | /users | /quit
+  1.61  Ion      < * Maria joined the chat
+  1.61  Ana      < * Maria joined the chat
+  1.62  Maria    < Joined chat as Maria (endpoint 127.0.0.1:42805, broadcast 127.255.255.255:5301, log /home/moiseid/RiderProjects/PR-Labs/Lab3/data/task2_Maria.log).
+  1.62  Maria    > /users
+  1.62  Maria    < Commands: <text> | /msg <name> <text> | /users | /quit
+  1.63  Maria    < Online (3): Maria (127.0.0.1:42805, you), Ana (127.0.0.1:57331), Ion (127.0.0.1:56097)
+  1.63  # waiting 11 s with no chat messages to verify 5 s ALIVE heartbeats
+ 12.63  Ana      > /users
+ 12.63  Ana      < Online (3): Ana (127.0.0.1:57331, you), Ion (127.0.0.1:56097), Maria (127.0.0.1:42805)
+ 12.64  Maria    > /quit
+ 12.64  Ion      < * Maria left the chat
+ 12.64  Ana      < * Maria left the chat
+ 12.65  Ion      > about to crash
+ 12.65  Ion      < [general] Ion: about to crash
+ 12.65  Ana      < [general] Ion: about to crash
+ 12.66  # Ion killed with SIGKILL (kill -9)
+ 15.66  Ana      > /users
+ 15.67  Ana      < Online (2): Ana (127.0.0.1:57331, you), Ion (127.0.0.1:56097)
+ 28.54  Ana      < * Ion left the chat
+ 28.54  Ana      > /quit
