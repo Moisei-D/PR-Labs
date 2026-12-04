@@ -186,6 +186,11 @@ public sealed class ChatPeer
             SendPrivateMessage(line);
             return true;
         }
+        if (line.StartsWith("/self"))
+        {
+            SendPrivateMessage($"/msg {myName} {line[6..]}");
+            return true;
+        }
 
         Console.WriteLine("Error: unknown command. Use /msg <name> <text>, /users, or /quit.");
         return true;
@@ -215,17 +220,19 @@ public sealed class ChatPeer
             Console.WriteLine($"Error: message is too long ({text.Length} characters, maximum is {Packet.MaxMessageChars}).");
             return;
         }
-
+        IPEndPoint? targetEndPoint;
         if (targetName == myName)
         {
-            Console.WriteLine("Error: cannot send a private message to yourself.");
-            return;
+            targetEndPoint = myEndPoint;
+            // Console.WriteLine("Error: cannot send a private message to yourself.");
+            // return;
         }
-
-        IPEndPoint? targetEndPoint;
-        lock (gate)
+        else
         {
-            targetEndPoint = peers.TryGetValue(targetName, out PeerInfo? info) ? info.EndPoint : null;
+            lock (gate)
+            {
+                targetEndPoint = peers.TryGetValue(targetName, out PeerInfo? info) ? info.EndPoint : null;
+            }
         }
 
         if (targetEndPoint == null)
@@ -336,7 +343,7 @@ public sealed class ChatPeer
         }
 
         // Our own broadcast datagram comes back to sharedSocket: recognise it by our unique endpoint.
-        if (sender.Equals(myEndPoint))
+        if (sender.Equals(myEndPoint) && packet.Type != "DM")
         {
             log.Write("RECV", sender, packet.Type + "-self", count);
             return;
@@ -359,7 +366,12 @@ public sealed class ChatPeer
 
             log.Write("RECV", sender, "DM", count);
             if (packet.From == myName)
+            {
+                Console.WriteLine($"[private] {packet.From}: {plainText}");
                 return;
+            }
+
+
 
             bool showMessage = UpdatePeer(packet.From, sender);
             if (showMessage)
